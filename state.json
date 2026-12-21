@@ -282,8 +282,8 @@
   6044,
   6059
  ],
- "last_run": "2026-12-21T09:47:47.244989+00:00",
- "jina_rot": 65,
+ "last_run": "2026-12-21T10:43:49.022826+00:00",
+ "jina_rot": 70,
  "x_accounts": [
   "JackalHang",
   "WillStrategist"
@@ -299,8 +299,11 @@
  },
  "source_backoff": {
   "reddit multi rss": 1797889649.5,
-  "reddit comments": 1797848249.6,
   "reddit search": 1797868049.7,
-  "linux.do": 1797868049.8
+  "linux.do": 1797868049.8,
+  "src-r1": 1797893027.5,
+  "src-r2": 1797851627.6,
+  "src-r3": 1797871427.6,
+  "src-f2": 1797871427.8
  }
 }
