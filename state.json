@@ -175,6 +175,7 @@
   "hMkuhD0wYA",
   "haha",
   "hikhwquge",
+  "iHopeEveryBodyAbleToAffordClaude",
   "ihaveCPonmycomputer",
   "iiwgipGGHQ",
   "jennyjenkins",
@@ -303,8 +304,8 @@
   6094,
   6095
  ],
- "last_run": "2026-12-23T08:18:20.433682+00:00",
- "jina_rot": 105,
+ "last_run": "2026-12-23T15:55:56.164919+00:00",
+ "jina_rot": 110,
  "x_accounts": [
   "JackalHang",
   "WillStrategist",
@@ -318,13 +319,12 @@
   "7Zxfiz1YVA": 2,
   "80ohRdupkg": 2,
   "sOFwSmv2QA": 1,
-  "x95syb15NQ": 1,
-  "iHopeEveryBodyAbleToAffordClaude": 2
+  "x95syb15NQ": 1
  },
  "source_backoff": {
-  "src-r2": 1798018736.0,
   "src-r1": 1798057084.4,
-  "src-r3": 1798035484.5,
-  "src-f2": 1798035484.7
+  "src-r2": 1798084534.2,
+  "src-r3": 1798062934.2,
+  "src-f2": 1798062934.5
  }
 }
