@@ -84,6 +84,7 @@
   "G6Btpo8sLQ",
   "G6fgpcdRsA",
   "GHI56RST",
+  "GIVEMECLAUDEPRO",
   "GaySex",
   "Gj8BHEMqYg",
   "GoL4",
@@ -106,6 +107,7 @@
   "NS6KRleuZQ",
   "NaczESFrw",
   "NaczESFrww",
+  "Nirbhay5335m",
   "O5JjDtW-Rg",
   "OE5Ipl-SEA",
   "PBtwBMB-Kg",
@@ -296,13 +298,17 @@
   6086,
   6087,
   6088,
-  6089
+  6089,
+  6092,
+  6094,
+  6095
  ],
- "last_run": "2026-12-23T01:46:10.080580+00:00",
- "jina_rot": 100,
+ "last_run": "2026-12-23T08:18:20.433682+00:00",
+ "jina_rot": 105,
  "x_accounts": [
   "JackalHang",
   "WillStrategist",
+  "aiatmax",
   "claudesready"
  ],
  "last_wave_opened": 0,
@@ -313,14 +319,12 @@
   "80ohRdupkg": 2,
   "sOFwSmv2QA": 1,
   "x95syb15NQ": 1,
-  "GIVEMECLAUDEPRO": 2,
-  "Nirbhay5335m": 2,
-  "iHopeEveryBodyAbleToAffordClaude": 1
+  "iHopeEveryBodyAbleToAffordClaude": 2
  },
  "source_backoff": {
-  "src-r1": 1798000142.3,
   "src-r2": 1798018736.0,
-  "src-r3": 1798011957.3,
-  "src-f2": 1798011957.7
+  "src-r1": 1798057084.4,
+  "src-r3": 1798035484.5,
+  "src-f2": 1798035484.7
  }
 }
