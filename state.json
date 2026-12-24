@@ -38,6 +38,7 @@
   "23d57",
   "23d57989-c",
   "2930ok",
+  "2BRF2YbmdQ",
   "2L4AD",
   "2L4AD7eZzQ",
   "2ad2ai",
@@ -304,8 +305,8 @@
   6094,
   6095
  ],
- "last_run": "2026-12-24T07:48:27.786523+00:00",
- "jina_rot": 125,
+ "last_run": "2026-12-24T15:25:18.860708+00:00",
+ "jina_rot": 130,
  "x_accounts": [
   "JackalHang",
   "WillStrategist",
@@ -320,13 +321,12 @@
   "80ohRdupkg": 2,
   "sOFwSmv2QA": 1,
   "x95syb15NQ": 1,
-  "2BRF2YbmdQ": 2,
-  "nigger": 1
+  "nigger": 2
  },
  "source_backoff": {
-  "src-r1": 1798103064.1,
   "src-r2": 1798141688.9,
-  "src-r3": 1798120088.9,
-  "src-f2": 1798120089.5
+  "src-r1": 1798169102.8,
+  "src-r3": 1798147502.9,
+  "src-f2": 1798147503.2
  }
 }
