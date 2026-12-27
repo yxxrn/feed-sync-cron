@@ -260,6 +260,7 @@
   5200,
   5337,
   5443,
+  5444,
   5445,
   5484,
   5527,
@@ -319,8 +320,8 @@
   6099,
   6103
  ],
- "last_run": "2026-12-27T19:56:12.948226+00:00",
- "jina_rot": 200,
+ "last_run": "2026-12-27T23:31:05.569968+00:00",
+ "jina_rot": 205,
  "x_accounts": [
   "JackalHang",
   "WillStrategist",
@@ -350,15 +351,14 @@
   "7ahh2FVP9Q": 1,
   "3fVGNjMfGQ": 1,
   "AWp7E3lVPg": 1,
-  "YWAsr_1fbB": 1,
-  "f2rlYb2i_g": 1
+  "YWAsr_1fbB": 2,
+  "f2rlYb2i_g": 1,
+  "4pwIfkfzXg": 1
  },
  "source_backoff": {
   "src-r1": 1798428014.6,
-  "src-r3": 1798406414.7,
-  "src-f2": 1798406414.9,
-  "src-p/meeshilgerss": 1798406414.9,
-  "src-p/palworld_official": 1798406415.0,
-  "src-r2": 1798444567.9
+  "src-r2": 1798444567.9,
+  "src-r3": 1798435833.4,
+  "src-f2": 1798435833.8
  }
 }
