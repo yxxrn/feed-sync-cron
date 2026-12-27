@@ -169,6 +169,7 @@
   "fQNl4qxe8w",
   "fSuCzvW1Pw",
   "fmjzx",
+  "fuckyallmama",
   "fuckyoubitch",
   "gm1LYCDKBw",
   "gptaimedic",
@@ -315,8 +316,8 @@
   6099,
   6103
  ],
- "last_run": "2026-12-26T22:27:16.320879+00:00",
- "jina_rot": 180,
+ "last_run": "2026-12-27T01:47:32.400077+00:00",
+ "jina_rot": 185,
  "x_accounts": [
   "JackalHang",
   "WillStrategist",
@@ -335,13 +336,12 @@
   "x95syb15NQ": 1,
   "Hk7QkPu6rQ": 1,
   "Ad3pzpKamA": 1,
-  "7ahh2FVP9Q": 1,
-  "fuckyallmama": 2
+  "7ahh2FVP9Q": 1
  },
  "source_backoff": {
-  "src-r1": 1798335929.3,
   "src-r2": 1798367215.9,
   "src-r3": 1798345615.9,
-  "src-f2": 1798345616.4
+  "src-f2": 1798345616.4,
+  "src-r1": 1798379234.5
  }
 }
