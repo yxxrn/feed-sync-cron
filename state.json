@@ -322,10 +322,11 @@
   6094,
   6095,
   6099,
-  6103
+  6103,
+  6122
  ],
- "last_run": "2026-12-31T18:02:21.985391+00:00",
- "jina_rot": 270,
+ "last_run": "2026-12-31T23:35:51.377697+00:00",
+ "jina_rot": 275,
  "x_accounts": [
   "B_Wallace_in_GA",
   "JackalHang",
@@ -356,13 +357,19 @@
   "3fVGNjMfGQ": 1,
   "AWp7E3lVPg": 1,
   "f2rlYb2i_g": 1,
-  "gw00zH1Avg": 1
+  "gw00zH1Avg": 1,
+  "5mvU5TvtlA": 1
  },
  "source_backoff": {
-  "src-r1": 1798756111.4,
-  "src-dir": 1798741941.0,
   "src-r2": 1798783341.0,
   "src-r3": 1798761741.0,
-  "src-f2": 1798761741.1
+  "src-f2": 1798761741.1,
+  "src-r1": 1798803350.3,
+  "src-dir": 1798761950.4,
+  "src-p/adiezhun": 1798781750.6,
+  "src-p/aiatmax": 1798781750.7,
+  "src-p/claudesready": 1798781750.8,
+  "src-p/clementtang": 1798781751.0,
+  "src-p/hppsunn": 1798781751.1
  }
 }
