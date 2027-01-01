@@ -61,6 +61,7 @@
   "4l-jDHjytA",
   "4pwIfkfzXg",
   "5kN3vkwg7w",
+  "5mvU5TvtlA",
   "5qYK9QXkuw",
   "5xOO_vw_oA",
   "6GKD9PtJfw",
@@ -325,8 +326,8 @@
   6103,
   6122
  ],
- "last_run": "2027-01-01T04:03:34.697893+00:00",
- "jina_rot": 280,
+ "last_run": "2027-01-01T12:47:07.619363+00:00",
+ "jina_rot": 285,
  "x_accounts": [
   "B_Wallace_in_GA",
   "JackalHang",
@@ -357,19 +358,13 @@
   "3fVGNjMfGQ": 1,
   "AWp7E3lVPg": 1,
   "f2rlYb2i_g": 1,
-  "gw00zH1Avg": 1,
-  "5mvU5TvtlA": 2
+  "gw00zH1Avg": 1
  },
  "source_backoff": {
-  "src-r2": 1798783341.0,
-  "src-r1": 1798803350.3,
-  "src-p/adiezhun": 1798781750.6,
-  "src-p/aiatmax": 1798781750.7,
-  "src-p/claudesready": 1798781750.8,
-  "src-p/clementtang": 1798781751.0,
-  "src-p/hppsunn": 1798781751.1,
-  "src-r3": 1798797813.8,
-  "src-dir": 1798778013.8,
-  "src-f2": 1798797814.0
+  "src-r1": 1798850809.0,
+  "src-dir": 1798809409.0,
+  "src-r2": 1798809409.1,
+  "src-r3": 1798829209.1,
+  "src-f2": 1798829209.3
  }
 }
