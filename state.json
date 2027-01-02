@@ -279,6 +279,7 @@
   5731,
   5732,
   5772,
+  5833,
   5858,
   5870,
   5878,
@@ -326,8 +327,8 @@
   6103,
   6122
  ],
- "last_run": "2027-01-02T08:31:50.924331+00:00",
- "jina_rot": 300,
+ "last_run": "2027-01-02T15:52:20.921322+00:00",
+ "jina_rot": 305,
  "x_accounts": [
   "B_Wallace_in_GA",
   "JackalHang",
@@ -340,9 +341,9 @@
   "hppsunn",
   "invideluxe",
   "meeshilgerss",
+  "meta",
   "otgonnyam1231",
-  "palworld_official",
-  "raytseng13"
+  "palworld_official"
  ],
  "last_wave_opened": 0,
  "failed_checks": {
@@ -361,10 +362,10 @@
   "gw00zH1Avg": 1
  },
  "source_backoff": {
-  "src-r2": 1798879193.9,
-  "src-r1": 1798897277.5,
-  "src-r3": 1798900289.3,
-  "src-dir": 1798880489.3,
-  "src-f2": 1798900289.6
+  "src-dir": 1798906919.7,
+  "src-r1": 1798948319.7,
+  "src-r2": 1798906919.8,
+  "src-r3": 1798926719.9,
+  "src-f2": 1798926720.5
  }
 }
